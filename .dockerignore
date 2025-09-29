@@ -1,0 +1,18 @@
+# Ignore node_modules and other unnecessary files
+node_modules
+dist
+build
+.cache
+*.log
+*.md
+
+# Git files
+.git
+.gitignore
+
+# Editor / system files
+.vscode
+.DS_Store
+Thumbs.db
+Dockerfile
+docker-compose.yml
